@@ -13,8 +13,9 @@
 
 #
 <!-- Image --> 
+<!--
 # <div align="center"><a href="https://www.yoshitha.tk"><img src="images/github pfp.png" height="300px" alt="Yoshitha Rathnayake" title="Yoshitha Rathnayake | Edited by Yoshitha Rathnayake"></a></div>
-
+-->
 
 <!-- Auto Typing About -->
 <div align="center" title="Who am I?"> 
